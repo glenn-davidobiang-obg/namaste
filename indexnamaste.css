@@ -1,0 +1,253 @@
+/* J'ai utiliser les couleurs et mesures de la maquette Figma */
+body{
+    background-color: #FFF4EB;
+}
+.entete{
+    border-bottom: 2px solid #CA9277;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.logo{
+    border: 2px solid none;
+    width: 85px;
+    height: 70px;
+    background-image: url("namaste images/Logo.png");
+    background-repeat: no-repeat;
+}
+.rect1{
+    border: 2px solid none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 700px;
+}
+.text1{
+    border: 2px solid none;
+    width: 559px;
+    height: 344px;
+}
+.text1 h1{
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    font-size: 72px;
+}
+.text1 p{
+    font-family: "Fredoka", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+}
+.bt{
+    background-color: #303030;
+    border-radius: 10px;
+    width: 208px;
+    height: 57px;
+    color: #FFF4EB;
+    margin-top: 25px;
+    
+}
+.img1{
+    border: 2px solid none;
+    width: 610px;
+    height: 543px;
+    background-image: url("namaste images/Yogatime.png");
+    background-repeat: no-repeat;
+}
+.rect2{
+    border: 2px solid none;
+    height: 800px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    background-color: #303030;
+    align-items: center;
+}
+.text2{
+    border: 2px solid none;
+    width: 793px;
+    height: 151px;
+    margin-left: -410px;
+}
+.text2 h1{
+    font-size: 64px;
+    font-family: "Montserrat", sans-serif;
+    color: #FFF4EB;
+}
+.text2 p{
+    font-size: 18px;
+    font-family: "Fredoka", sans-serif;
+    color: #FFF4EB;
+}
+.videoYTB {
+     border: 2px solid none;
+     display: flex;
+     justify-content: space-around;
+     width: 1220px;
+
+}
+.YTB{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
+.T1{
+    font-family: "Fredoka", sans-serif;
+    font-size: 18px;
+    color: #FFF4EB;
+}
+.T2{
+    font-family: "Fredoka", sans-serif;
+    font-size: 12px;
+    color: #CA9277;
+    margin-top: -10px;
+}
+.img2{
+    border: 2px solid none;
+    width: 440px;
+    height: 548px;
+    background-image: url("namaste images/healthy.jpg");
+    background-repeat: no-repeat;
+    margin-bottom: -200px;
+}
+.img3{
+    border: 2px solid none;
+    width: 608px;
+    height: 745px;
+    background-image: url("namaste images/Start.jpg");
+    background-repeat: no-repeat;
+    margin-bottom: -155px;
+}
+.rect3{
+    border: 2px solid none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 900px;
+}
+.rect4{
+    border: 2px solid none;
+    height: 400px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    background-color: #303030;
+    align-items: center;
+}
+.rect4 h1{
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    font-size: 72px;
+    color: #FFF4EB; 
+}
+.rect4 button{
+    background-color: #CA9277;
+    border-radius: 10px;
+    width: 208px;
+    height: 57px;
+    color: #FFF4EB;
+    margin-top: -25px;
+    margin-left: -5px;
+}
+span{
+    color: #303030;
+} 
+.rect5{
+    border: 2px solid none;
+    height: 1000px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: center;  
+}
+.rect5 h1{
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    font-size: 72px;
+    color:#000000;
+}
+.rect5 span{
+    color: #FFF4EB;
+}
+.rect5 p{
+    font-family: "Fredoka", sans-serif;
+    font-weight: 400;
+    font-size: 18px; 
+    margin-top: -40px;
+}
+.piedpage{
+    border: 2px solid none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 300px;
+}
+.piedpage1{
+    border: 2px solid none;
+    display: flex;
+    flex-direction: column;
+    height: 223px;
+    width: 266px;
+    margin-left: -70px;
+}
+.logo2{
+    border: 2px solid none;
+    width: 135px;
+    height: 70px;
+    background-image: url("namaste images/namaste logo 2.png");
+    background-repeat: no-repeat;
+}
+.icone{
+    border: 2px solid none;
+     width: 220px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.T3{
+    font-family: "Fredoka", sans-serif;
+    font-size: 16px;
+    color: #303030;
+    margin-top: 10px;
+}
+.liste{
+    border: 2px solid none;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+h3{
+    font-family: "Fredoka", sans-serif;
+    font-size: 18px;
+    color: #303030;
+}
+ul{
+    list-style-type: none;
+}
+li{
+   
+    font-family: "Fredoka", sans-serif;
+    font-size: 14px;
+    color: #303030;
+    margin: 10px auto; 
+}
+footer{
+    background-color: #303030;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+p{
+    font-family: "Fredoka", sans-serif;
+    font-size: 16px;
+    color: #FFF4EB;
+}
+
+
+
+
+
+
